@@ -1,6 +1,6 @@
 # WinUp
 
-Windows 11'i Mac gibi kullanmak için bir kabuk: üst menü çubuğu, Dock, Dosyalar, Ayarlar, Galeri, Mission Control, uygulama başına ses ve Mac düzeninde pencere düğmeleri. Windows'un kendisi değişmez; WinUp üstünde çalışır ve kapatınca her şey eski hâline döner.
+Windows 11'i Mac gibi kullanmak için bir kabuk: üst menü çubuğu, Dock, Dosyalar, Ayarlar, Galeri, Mission Control, uygulama başına ses ve Mac düzeninde pencere düğmeleri. WinUp, Windows'un üstünde çalışır; sistem dosyalarını değiştirmez. Kapatınca görev çubuğu ve masaüstü geri gelir. Görünümle ilgili birkaç Windows ayarını kendisi değiştirir (imleç, kilit ekranı resmi, masaüstündeki klasör simgeleri); bunların hepsi Ayarlar > Görünüm ve Duvar kâğıdı bölümlerinden kapatılır ve eski hâline döner.
 
 ## Kurulum
 
